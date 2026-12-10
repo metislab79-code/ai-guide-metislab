@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "q-generative-ai",
+    "conceptId": "generative-ai",
+    "category": "basics",
+    "question": "생성형 AI를 가장 잘 설명한 것은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "글이나 그림 같은 새로운 결과물을 만들어 내는 AI"
+      },
+      {
+        "id": "b",
+        "text": "저장된 파일을 이름순으로 정리해 주는 프로그램"
+      },
+      {
+        "id": "c",
+        "text": "인터넷 속도를 빠르게 해 주는 장치"
+      },
+      {
+        "id": "d",
+        "text": "컴퓨터 바이러스를 찾아 지워 주는 프로그램"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "생성형 AI는 요청을 받으면 글, 그림, 음악 같은 결과물을 새로 만들어 냅니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-llm",
+    "conceptId": "llm",
+    "category": "basics",
+    "question": "LLM(대규모 언어 모델)은 무엇을 학습해서 만들어졌을까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "컴퓨터 부품의 설계도"
+      },
+      {
+        "id": "b",
+        "text": "전국의 도로 지도"
+      },
+      {
+        "id": "c",
+        "text": "아주 많은 양의 글"
+      },
+      {
+        "id": "d",
+        "text": "사용자의 지문과 얼굴"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "LLM은 아주 많은 글을 학습해서 글을 이해하고 쓸 수 있게 된 AI입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-prompt",
+    "conceptId": "prompt",
+    "category": "basics",
+    "question": "프롬프트란 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI에게 입력하는 질문이나 요청 문장"
+      },
+      {
+        "id": "b",
+        "text": "AI 서비스의 이용 요금 고지서"
+      },
+      {
+        "id": "c",
+        "text": "AI 서비스에 가입할 때 쓰는 비밀번호"
+      },
+      {
+        "id": "d",
+        "text": "AI가 만든 그림을 저장하는 폴더"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "프롬프트는 AI에게 무엇을 해 달라고 알려 주는 질문이나 요청 문장입니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-token",
+    "conceptId": "token",
+    "category": "basics",
+    "question": "AI에서 말하는 토큰은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI 서비스에 로그인할 때 받는 인증 문자"
+      },
+      {
+        "id": "b",
+        "text": "AI가 글을 읽고 쓸 때 세는 작은 글 조각 단위"
+      },
+      {
+        "id": "c",
+        "text": "AI가 그린 그림의 가로세로 크기"
+      },
+      {
+        "id": "d",
+        "text": "AI 회사가 발행하는 할인 쿠폰"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "AI는 글을 토큰이라는 작은 조각으로 나누어 읽고 쓰며, 사용량도 이 단위로 셉니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-multimodal",
+    "conceptId": "multimodal",
+    "category": "basics",
+    "question": "멀티모달 AI의 특징으로 알맞은 것은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "여러 나라 말 중 한 가지 말만 이해한다"
+      },
+      {
+        "id": "b",
+        "text": "글, 사진, 소리 등 여러 종류의 정보를 함께 다룬다"
+      },
+      {
+        "id": "c",
+        "text": "인터넷이 없어도 항상 최신 정보를 안다"
+      },
+      {
+        "id": "d",
+        "text": "한 번에 한 사람만 사용할 수 있다"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "멀티모달은 글뿐 아니라 사진, 소리, 영상 같은 여러 형태의 정보를 함께 다루는 능력입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-model",
+    "conceptId": "model",
+    "category": "basics",
+    "question": "AI 서비스에서 모델은 어떤 역할을 할까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "인터넷 연결 상태를 점검하는 역할"
+      },
+      {
+        "id": "b",
+        "text": "화면의 글자 크기를 조절하는 역할"
+      },
+      {
+        "id": "c",
+        "text": "사용자의 결제 정보를 보관하는 역할"
+      },
+      {
+        "id": "d",
+        "text": "질문을 이해하고 답을 만들어 내는 두뇌 역할"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "모델은 AI 서비스 안에서 실제로 답을 만들어 내는 두뇌에 해당합니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-chatbot",
+    "conceptId": "chatbot",
+    "category": "basics",
+    "question": "챗봇을 가장 잘 설명한 것은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "문서를 종이로 인쇄해 주는 기계"
+      },
+      {
+        "id": "b",
+        "text": "대화하듯 질문하면 답해 주는 프로그램"
+      },
+      {
+        "id": "c",
+        "text": "사진을 자동으로 백업해 주는 저장 공간"
+      },
+      {
+        "id": "d",
+        "text": "회의실을 예약해 주는 전화번호"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "챗봇은 사람과 글이나 말로 대화하며 질문에 답해 주는 프로그램입니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-hallucination",
+    "conceptId": "hallucination",
+    "category": "usage",
+    "question": "AI가 없는 통계 수치를 진짜처럼 말했습니다. 이런 현상을 무엇이라고 할까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "커넥터"
+      },
+      {
+        "id": "b",
+        "text": "할루시네이션(환각)"
+      },
+      {
+        "id": "c",
+        "text": "예약 작업"
+      },
+      {
+        "id": "d",
+        "text": "멀티모달"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "AI가 사실이 아닌 내용을 그럴듯하게 말하는 현상을 할루시네이션이라고 합니다. 그래서 중요한 내용은 꼭 확인해야 합니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-context",
+    "conceptId": "context",
+    "category": "usage",
+    "question": "AI에게 컨텍스트(맥락)를 알려 주면 어떤 점이 좋을까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "컴퓨터의 저장 공간이 늘어난다"
+      },
+      {
+        "id": "b",
+        "text": "상황에 더 잘 맞는 답을 받을 수 있다"
+      },
+      {
+        "id": "c",
+        "text": "인터넷 요금이 줄어든다"
+      },
+      {
+        "id": "d",
+        "text": "AI가 답을 하지 않게 된다"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "배경 정보와 상황을 알려 주면 AI가 내 사정에 맞는 답을 하기 쉬워집니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-deep-research",
+    "conceptId": "deep-research",
+    "category": "usage",
+    "question": "딥리서치(심층리서치)는 어떤 때 쓰면 좋을까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "짧은 인사말 한 줄이 필요할 때"
+      },
+      {
+        "id": "b",
+        "text": "사진의 밝기를 조절하고 싶을 때"
+      },
+      {
+        "id": "c",
+        "text": "여러 자료를 조사해 출처가 달린 보고서가 필요할 때"
+      },
+      {
+        "id": "d",
+        "text": "비밀번호를 바꾸고 싶을 때"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "딥리서치는 AI가 여러 자료를 찾아 읽고 보고서로 정리해 주는 기능이라 자료 조사에 알맞습니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-canvas",
+    "conceptId": "canvas",
+    "category": "usage",
+    "question": "캔버스 기능의 좋은 점은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI가 전화를 대신 받아 준다"
+      },
+      {
+        "id": "b",
+        "text": "결과물을 옆에 띄워 놓고 필요한 부분만 고칠 수 있다"
+      },
+      {
+        "id": "c",
+        "text": "인터넷 없이도 최신 뉴스를 찾아 준다"
+      },
+      {
+        "id": "d",
+        "text": "대화 기록이 자동으로 모두 지워진다"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "캔버스는 문서나 코드를 작업 공간에 띄워 놓고 AI와 함께 바로 고쳐 쓰는 기능입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-vibe-coding",
+    "conceptId": "vibe-coding",
+    "category": "usage",
+    "question": "바이브코딩은 프로그램을 어떻게 만드는 방법일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "만들고 싶은 것을 말로 설명해 AI가 코드를 쓰게 한다"
+      },
+      {
+        "id": "b",
+        "text": "코드를 한 줄씩 외워서 직접 입력한다"
+      },
+      {
+        "id": "c",
+        "text": "종이에 코드를 손으로 써서 제출한다"
+      },
+      {
+        "id": "d",
+        "text": "다른 사람의 프로그램을 허락 없이 복사한다"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "바이브코딩은 원하는 것을 말로 설명하고 AI가 프로그램을 만들게 하는 방법입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-prompt-engineering",
+    "conceptId": "prompt-engineering",
+    "category": "usage",
+    "question": "다음 중 더 좋은 답을 얻기 쉬운 요청은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"글 써 줘\""
+      },
+      {
+        "id": "b",
+        "text": "\"주민 대상 행사 안내문을 300자로, 일시와 장소를 넣어 써 줘\""
+      },
+      {
+        "id": "c",
+        "text": "\"아무거나 해 줘\""
+      },
+      {
+        "id": "d",
+        "text": "\"알아서 잘 부탁해\""
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "대상, 분량, 들어갈 내용을 분명히 말하면 AI가 원하는 결과에 가까운 답을 줍니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-persona",
+    "conceptId": "persona",
+    "category": "usage",
+    "question": "AI에게 페르소나를 준다는 것은 무슨 뜻일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"너는 홍보 전문가야\"처럼 역할을 정해 준다"
+      },
+      {
+        "id": "b",
+        "text": "AI에게 내 사진을 보내 준다"
+      },
+      {
+        "id": "c",
+        "text": "AI 서비스를 다른 사람에게 선물한다"
+      },
+      {
+        "id": "d",
+        "text": "AI의 이름을 내 이름으로 바꾼다"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "페르소나는 AI에게 역할을 정해 주어 그 입장에서 답하게 하는 방법입니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-few-shot",
+    "conceptId": "few-shot",
+    "category": "usage",
+    "question": "퓨샷은 어떤 방법일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI의 답을 사진으로 찍어 저장한다"
+      },
+      {
+        "id": "b",
+        "text": "질문을 아주 짧게 한 단어로만 쓴다"
+      },
+      {
+        "id": "c",
+        "text": "같은 질문을 여러 서비스에 동시에 보낸다"
+      },
+      {
+        "id": "d",
+        "text": "원하는 답의 예시를 몇 개 보여 주고 따라 하게 한다"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "퓨샷은 예시를 몇 개 먼저 보여 주어 AI가 같은 형식과 말투로 답하게 하는 방법입니다.",
+    "difficulty": "활용",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-connector",
+    "conceptId": "connector",
+    "category": "connect",
+    "question": "커넥터는 어떤 일을 하는 기능일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI에게 일하는 절차를 알려 주는 지침이다"
+      },
+      {
+        "id": "b",
+        "text": "AI의 답변 글자 색을 바꾼다"
+      },
+      {
+        "id": "c",
+        "text": "AI와의 대화를 자동으로 삭제한다"
+      },
+      {
+        "id": "d",
+        "text": "AI를 캘린더 같은 외부 서비스와 데이터에 연결한다"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "커넥터는 AI를 외부 서비스와 데이터에 연결하는 기능입니다. 일하는 방법을 알려 주는 것은 스킬입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-mcp",
+    "conceptId": "mcp",
+    "category": "connect",
+    "question": "MCP를 가장 잘 설명한 것은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI 서비스의 유료 요금제 이름"
+      },
+      {
+        "id": "b",
+        "text": "AI의 답을 번역해 주는 사전"
+      },
+      {
+        "id": "c",
+        "text": "AI가 그림을 그리는 기능의 이름"
+      },
+      {
+        "id": "d",
+        "text": "AI와 외부 도구를 연결하는 공통 규격"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "MCP는 AI와 외부 도구를 같은 방식으로 연결할 수 있게 정한 공통 규격입니다.",
+    "difficulty": "활용",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-mcp-server",
+    "conceptId": "mcp-server",
+    "category": "connect",
+    "question": "MCP와 MCP 서버의 관계로 알맞은 것은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "MCP 서버는 AI의 답변을 인쇄하는 장치이다"
+      },
+      {
+        "id": "b",
+        "text": "MCP는 컴퓨터이고, MCP 서버는 모니터이다"
+      },
+      {
+        "id": "c",
+        "text": "둘은 이름만 다르고 완전히 같은 것이다"
+      },
+      {
+        "id": "d",
+        "text": "MCP는 연결 규격이고, MCP 서버는 그 규격에 맞춰 서비스를 내어 주는 프로그램이다"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "MCP는 공통 규격이고, MCP 서버는 그 규격에 맞춰 특정 서비스의 기능과 데이터를 AI에게 제공하는 프로그램입니다.",
+    "difficulty": "활용",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-skill",
+    "conceptId": "skill",
+    "category": "connect",
+    "question": "스킬을 가장 잘 설명한 것은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI를 외부 서비스에 연결하는 통로"
+      },
+      {
+        "id": "b",
+        "text": "AI와 외부 도구를 연결하는 공통 규격"
+      },
+      {
+        "id": "c",
+        "text": "AI에게 어떻게 일할지 알려 주는 업무 지침과 절차"
+      },
+      {
+        "id": "d",
+        "text": "AI가 한 번에 읽을 수 있는 글의 분량"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "스킬은 일하는 방법과 절차를 담은 지침입니다. 외부 서비스에 연결하는 것은 커넥터, 연결의 공통 규격은 MCP입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-plugin",
+    "conceptId": "plugin",
+    "category": "connect",
+    "question": "플러그인은 어떤 것일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI에게 보내는 질문 문장"
+      },
+      {
+        "id": "b",
+        "text": "AI 대화를 기록에 남기지 않는 방식"
+      },
+      {
+        "id": "c",
+        "text": "AI의 기능을 넓혀 주는 도구 또는 기능 묶음"
+      },
+      {
+        "id": "d",
+        "text": "AI가 틀린 답을 하는 현상"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "플러그인은 AI에 덧붙여 할 수 있는 일을 늘려 주는 도구 또는 기능 묶음입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-api",
+    "conceptId": "api",
+    "category": "connect",
+    "question": "API는 무엇을 위한 것일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "대화 기록을 지우기 위한 버튼"
+      },
+      {
+        "id": "b",
+        "text": "사람이 AI와 음성으로 대화하기 위한 마이크"
+      },
+      {
+        "id": "c",
+        "text": "AI가 만든 그림을 인쇄하기 위한 용지"
+      },
+      {
+        "id": "d",
+        "text": "프로그램끼리 정해진 방식으로 정보를 주고받기 위한 창구"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "API는 프로그램과 프로그램이 약속된 방식으로 정보를 주고받는 창구입니다.",
+    "difficulty": "활용",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-tool-calling",
+    "conceptId": "tool-calling",
+    "category": "connect",
+    "question": "도구 호출이란 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "사용자가 AI 회사에 전화를 거는 것"
+      },
+      {
+        "id": "b",
+        "text": "AI가 필요할 때 검색이나 계산 같은 도구를 불러서 쓰는 것"
+      },
+      {
+        "id": "c",
+        "text": "AI가 사용자의 컴퓨터를 끄는 것"
+      },
+      {
+        "id": "d",
+        "text": "AI가 같은 답을 여러 번 반복하는 것"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "도구 호출은 AI가 혼자 답하기 어려울 때 검색, 계산 같은 도구를 불러 쓰는 기능입니다.",
+    "difficulty": "활용",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-agent",
+    "conceptId": "agent",
+    "category": "connect",
+    "question": "AI 에이전트가 일반 챗봇과 가장 다른 점은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "목표를 주면 여러 단계를 스스로 이어서 일을 처리한다"
+      },
+      {
+        "id": "b",
+        "text": "글자를 전혀 이해하지 못한다"
+      },
+      {
+        "id": "c",
+        "text": "사람이 모든 단계를 하나씩 눌러 주어야 한다"
+      },
+      {
+        "id": "d",
+        "text": "질문에 한 줄로만 답한다"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "에이전트는 목표를 받으면 스스로 계획을 세우고 여러 단계를 이어서 처리합니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-project",
+    "conceptId": "project",
+    "category": "workspace",
+    "question": "AI 서비스의 프로젝트 기능은 무엇을 위한 것일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "한 업무의 대화, 자료, 지침을 한곳에 모아 두기 위한 것"
+      },
+      {
+        "id": "b",
+        "text": "대화를 모두 자동으로 지우기 위한 것"
+      },
+      {
+        "id": "c",
+        "text": "AI의 답변 속도를 측정하기 위한 것"
+      },
+      {
+        "id": "d",
+        "text": "다른 사람의 계정을 빌려 쓰기 위한 것"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "프로젝트는 업무별로 대화, 자료, 지침을 모아 두는 작업 공간입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-memory",
+    "conceptId": "memory",
+    "category": "workspace",
+    "question": "AI의 메모리 기능은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "컴퓨터의 저장 공간을 늘려 주는 부품"
+      },
+      {
+        "id": "b",
+        "text": "AI가 그림을 더 크게 그리는 기능"
+      },
+      {
+        "id": "c",
+        "text": "대화 내용을 종이로 인쇄하는 기능"
+      },
+      {
+        "id": "d",
+        "text": "이전 대화에서 알게 된 내 정보와 선호를 기억해 두는 기능"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "메모리는 AI가 내 정보나 선호를 기억해 두었다가 다음 대화에 활용하는 기능입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-custom-instructions",
+    "conceptId": "custom-instructions",
+    "category": "workspace",
+    "question": "맞춤 지침을 설정해 두면 어떤 점이 좋을까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI의 답이 항상 100% 정확해진다"
+      },
+      {
+        "id": "b",
+        "text": "다른 사람의 대화 내용을 볼 수 있다"
+      },
+      {
+        "id": "c",
+        "text": "AI가 인터넷 없이도 작동한다"
+      },
+      {
+        "id": "d",
+        "text": "원하는 말투와 형식을 매번 다시 말하지 않아도 된다"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "맞춤 지침은 AI가 늘 지킬 말투와 형식을 미리 적어 두는 설정이라 반복 설명을 줄여 줍니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-artifact",
+    "conceptId": "artifact",
+    "category": "workspace",
+    "question": "아티팩트는 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI에게 역할을 정해 주는 방법"
+      },
+      {
+        "id": "b",
+        "text": "AI가 사실이 아닌 말을 하는 현상"
+      },
+      {
+        "id": "c",
+        "text": "AI 서비스의 회원 가입 절차"
+      },
+      {
+        "id": "d",
+        "text": "AI가 만든 결과물을 대화와 따로 떼어 보여 주는 Claude의 기능"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "아티팩트는 Claude가 만든 문서, 표, 앱 같은 결과물을 별도 화면에 보여 주는 기능입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-context-window",
+    "conceptId": "context-window",
+    "category": "workspace",
+    "question": "컨텍스트 윈도우는 무엇을 뜻할까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI 서비스 화면의 창 크기"
+      },
+      {
+        "id": "b",
+        "text": "AI가 하루에 쉴 수 있는 시간"
+      },
+      {
+        "id": "c",
+        "text": "AI가 한 번에 읽고 기억할 수 있는 글의 최대 분량"
+      },
+      {
+        "id": "d",
+        "text": "AI가 그릴 수 있는 그림의 개수"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "컨텍스트 윈도우는 AI가 한 번에 다룰 수 있는 글의 양입니다. 넘치면 앞 내용을 놓칠 수 있습니다.",
+    "difficulty": "활용",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-reasoning-mode",
+    "conceptId": "reasoning-mode",
+    "category": "workspace",
+    "question": "추론 모드는 어떤 때 쓰면 좋을까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "대화 기록을 지우고 싶을 때"
+      },
+      {
+        "id": "b",
+        "text": "화면을 어둡게 바꾸고 싶을 때"
+      },
+      {
+        "id": "c",
+        "text": "조건이 복잡해서 꼼꼼히 따져 봐야 하는 문제를 물을 때"
+      },
+      {
+        "id": "d",
+        "text": "간단한 인사말을 빨리 받고 싶을 때"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "추론 모드는 AI가 단계별로 더 오래 생각한 뒤 답하는 방식이라 복잡한 문제에 알맞습니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-system-prompt",
+    "conceptId": "system-prompt",
+    "category": "workspace",
+    "question": "시스템 프롬프트는 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI 서비스의 오류 안내 문구"
+      },
+      {
+        "id": "b",
+        "text": "사용자가 대화 중에 보내는 마지막 질문"
+      },
+      {
+        "id": "c",
+        "text": "AI가 만든 그림 파일의 이름"
+      },
+      {
+        "id": "d",
+        "text": "대화 전에 AI에게 미리 주어지는 기본 규칙과 역할 설명"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "시스템 프롬프트는 대화가 시작되기 전에 AI에게 주어지는 기본 규칙과 역할 설명입니다.",
+    "difficulty": "활용",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-rag",
+    "conceptId": "rag",
+    "category": "workspace",
+    "question": "RAG 방식의 특징은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "자료를 전혀 보지 않고 기억만으로 답한다"
+      },
+      {
+        "id": "b",
+        "text": "자료에서 관련 내용을 먼저 찾은 뒤 그것을 바탕으로 답한다"
+      },
+      {
+        "id": "c",
+        "text": "질문을 받으면 무조건 답을 거절한다"
+      },
+      {
+        "id": "d",
+        "text": "답을 항상 그림으로만 보여 준다"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "RAG는 답하기 전에 자료에서 관련 내용을 찾아 근거로 삼는 방식이라, 자료에 바탕을 둔 답을 얻는 데 도움이 됩니다.",
+    "difficulty": "활용",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-privacy",
+    "conceptId": "privacy",
+    "category": "safety",
+    "question": "AI에게 민원 내용을 요약시킬 때 올바른 행동은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "민원인의 사진을 함께 올린다"
+      },
+      {
+        "id": "b",
+        "text": "민원인의 계좌번호를 추가로 적어 준다"
+      },
+      {
+        "id": "c",
+        "text": "이름과 연락처를 지우거나 바꾼 뒤 입력한다"
+      },
+      {
+        "id": "d",
+        "text": "주민등록번호까지 그대로 입력한다"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "개인을 알아볼 수 있는 정보는 지우거나 바꾼 뒤에 입력해야 안전합니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-copyright",
+    "conceptId": "copyright",
+    "category": "safety",
+    "question": "AI로 만든 음악을 기관 홍보 영상에 쓰려고 합니다. 먼저 할 일은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "만든 사람을 다른 사람 이름으로 적는다"
+      },
+      {
+        "id": "b",
+        "text": "서비스 이용 약관에서 사용 가능 범위를 확인한다"
+      },
+      {
+        "id": "c",
+        "text": "확인 없이 바로 영상에 넣어 공개한다"
+      },
+      {
+        "id": "d",
+        "text": "유명 가수의 곡과 똑같이 만들어 달라고 한다"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "저작권 문제가 없도록, 결과물을 어디까지 쓸 수 있는지 약관에서 먼저 확인해야 합니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-deepfake",
+    "conceptId": "deepfake",
+    "category": "safety",
+    "question": "딥페이크란 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI가 긴 글을 짧게 줄여 주는 기능"
+      },
+      {
+        "id": "b",
+        "text": "AI에게 예시를 보여 주는 질문 방법"
+      },
+      {
+        "id": "c",
+        "text": "AI 대화를 저장하는 폴더"
+      },
+      {
+        "id": "d",
+        "text": "AI로 실제 사람의 얼굴이나 목소리를 진짜처럼 꾸민 가짜 영상이나 음성"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "딥페이크는 AI로 사람의 얼굴이나 목소리를 진짜처럼 꾸며 낸 가짜 콘텐츠입니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-source-check",
+    "conceptId": "source-check",
+    "category": "safety",
+    "question": "AI가 알려 준 통계를 보고서에 쓰려고 합니다. 가장 올바른 행동은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "출처 링크를 열어 원문과 같은지 확인한다"
+      },
+      {
+        "id": "b",
+        "text": "숫자를 보기 좋게 조금 바꿔 적는다"
+      },
+      {
+        "id": "c",
+        "text": "출처를 지우고 내가 조사한 것처럼 쓴다"
+      },
+      {
+        "id": "d",
+        "text": "AI가 말했으니 그대로 옮겨 적는다"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "AI의 답은 틀릴 수 있으므로 원문 자료에서 직접 확인한 뒤 사용해야 합니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-bias",
+    "conceptId": "bias",
+    "category": "safety",
+    "question": "AI의 편향에 대처하는 올바른 방법은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "치우친 표현이 없는지 사람이 한 번 더 검토한다"
+      },
+      {
+        "id": "b",
+        "text": "글자 크기를 키워서 읽는다"
+      },
+      {
+        "id": "c",
+        "text": "AI의 답은 언제나 공정하다고 믿는다"
+      },
+      {
+        "id": "d",
+        "text": "같은 답을 여러 번 복사해 붙여 넣는다"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "AI는 학습한 자료의 영향으로 치우친 답을 할 수 있어, 사람이 다시 살펴보는 것이 중요합니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-security",
+    "conceptId": "security",
+    "category": "safety",
+    "question": "AI를 안전하게 쓰는 행동으로 알맞은 것은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "비밀번호와 인증번호는 대화창에 입력하지 않는다"
+      },
+      {
+        "id": "b",
+        "text": "계정 비밀번호를 대화창에 적어 두고 기억하게 한다"
+      },
+      {
+        "id": "c",
+        "text": "모르는 사람과 AI 계정을 함께 쓴다"
+      },
+      {
+        "id": "d",
+        "text": "외부 서비스 연결 시 모든 권한을 확인 없이 허용한다"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "비밀번호 같은 중요한 정보는 AI에 입력하지 않고, 연결 권한도 필요한 만큼만 허용해야 안전합니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-summarization",
+    "conceptId": "summarization",
+    "category": "work",
+    "question": "AI에게 요약을 맡긴 뒤 꼭 해야 할 일은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "요약을 더 길게 늘려 달라고만 한다"
+      },
+      {
+        "id": "b",
+        "text": "확인 없이 바로 결재를 올린다"
+      },
+      {
+        "id": "c",
+        "text": "중요한 내용이 빠지거나 틀리지 않았는지 원문과 비교한다"
+      },
+      {
+        "id": "d",
+        "text": "원문 파일을 바로 삭제한다"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "AI의 요약에는 빠지거나 틀린 내용이 있을 수 있어, 원문과 비교해 확인해야 합니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-translation",
+    "conceptId": "translation",
+    "category": "work",
+    "question": "AI 번역을 업무에 쓸 때 알맞은 태도는 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "번역된 글을 읽지 않고 바로 보낸다"
+      },
+      {
+        "id": "b",
+        "text": "번역 결과는 절대 틀리지 않으니 확인하지 않는다"
+      },
+      {
+        "id": "c",
+        "text": "이름, 숫자, 날짜가 바르게 옮겨졌는지 확인한다"
+      },
+      {
+        "id": "d",
+        "text": "비공개 계약서도 걱정 없이 통째로 넣는다"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "AI 번역도 틀릴 수 있으므로 이름, 숫자, 날짜 같은 중요한 부분은 꼭 확인해야 합니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-meeting-notes",
+    "conceptId": "meeting-notes",
+    "category": "work",
+    "question": "AI에게 회의록 정리를 맡길 때 가장 좋은 요청은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"안건별 결정 사항, 담당자, 기한을 표로 정리해 줘\""
+      },
+      {
+        "id": "b",
+        "text": "\"회의 어땠는지 맞혀 봐\""
+      },
+      {
+        "id": "c",
+        "text": "\"회의록을 재미있는 소설로 바꿔 줘\""
+      },
+      {
+        "id": "d",
+        "text": "\"회의에 없던 내용도 지어내서 채워 줘\""
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "무엇을 어떤 형식으로 정리할지 분명히 말하면 쓸모 있는 회의록을 얻을 수 있습니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-data-analysis",
+    "conceptId": "data-analysis",
+    "category": "work",
+    "question": "AI로 데이터 분석을 할 때 주의할 점은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "개인정보가 담긴 명단을 그대로 올린다"
+      },
+      {
+        "id": "b",
+        "text": "계산 결과를 원래 자료와 비교해 다시 확인한다"
+      },
+      {
+        "id": "c",
+        "text": "자료 없이 결과만 지어 달라고 한다"
+      },
+      {
+        "id": "d",
+        "text": "AI가 낸 숫자는 검토 없이 그대로 발표한다"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "AI의 계산과 해석도 틀릴 수 있으므로 원래 자료와 비교해 확인해야 합니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-image-generation",
+    "conceptId": "image-generation",
+    "category": "work",
+    "question": "이미지 생성 AI는 어떻게 사용할까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "그림 파일의 이름만 바꾸면 된다"
+      },
+      {
+        "id": "b",
+        "text": "종이에 그린 그림을 우편으로 보낸다"
+      },
+      {
+        "id": "c",
+        "text": "원하는 그림을 글로 설명해서 요청한다"
+      },
+      {
+        "id": "d",
+        "text": "카메라로 직접 사진을 찍어야만 한다"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "이미지 생성은 원하는 그림을 글로 설명하면 AI가 그림을 만들어 주는 기능입니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-voice-mode",
+    "conceptId": "voice-mode",
+    "category": "work",
+    "question": "음성 모드는 어떤 대화 방식일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "그림으로만 묻고 답하는 방식"
+      },
+      {
+        "id": "b",
+        "text": "종이에 써서 우편으로 주고받는 방식"
+      },
+      {
+        "id": "c",
+        "text": "말로 묻고 목소리로 답을 듣는 방식"
+      },
+      {
+        "id": "d",
+        "text": "대화 없이 파일만 저장하는 방식"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "음성 모드는 글자를 치는 대신 말로 묻고 목소리로 답을 듣는 방식입니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-file-upload",
+    "conceptId": "file-upload",
+    "category": "work",
+    "question": "AI에 파일을 올릴 때 가장 주의할 점은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "파일을 올린 뒤 컴퓨터를 꺼야 한다"
+      },
+      {
+        "id": "b",
+        "text": "같은 파일을 열 번 이상 올려야 한다"
+      },
+      {
+        "id": "c",
+        "text": "개인정보나 비공개 문서가 들어 있지 않은지 확인한다"
+      },
+      {
+        "id": "d",
+        "text": "파일 이름을 반드시 영어로 바꾼다"
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "파일에 개인정보나 비공개 내용이 있으면 밖으로 새어 나갈 수 있으니 올리기 전에 확인해야 합니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-company-data-protection",
+    "conceptId": "company-data-protection",
+    "category": "worksec",
+    "question": "업무에 AI를 쓰기 전에 가장 먼저 확인할 것은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "우리 기관의 AI 이용 지침과 입력해도 되는 자료 범위"
+      },
+      {
+        "id": "b",
+        "text": "AI가 답하는 데 걸리는 시간"
+      },
+      {
+        "id": "c",
+        "text": "AI 서비스 화면의 배경 색"
+      },
+      {
+        "id": "d",
+        "text": "동료가 가장 좋아하는 AI의 이름"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "기관마다 허용된 서비스와 자료 범위가 다르므로 이용 지침부터 확인해야 합니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-training-opt-out",
+    "conceptId": "training-opt-out",
+    "category": "worksec",
+    "question": "학습 제외 설정은 무엇을 위한 것일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "내 대화가 AI 모델 개선 학습에 쓰이지 않게 하기 위한 것"
+      },
+      {
+        "id": "b",
+        "text": "AI의 답변 속도를 높이기 위한 것"
+      },
+      {
+        "id": "c",
+        "text": "AI가 한국어를 못 쓰게 하기 위한 것"
+      },
+      {
+        "id": "d",
+        "text": "이용 요금을 자동으로 내기 위한 것"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "학습 제외 설정은 내 대화 내용이 AI 모델을 개선하는 데 쓰이지 않도록 끄는 설정입니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-temporary-chat",
+    "conceptId": "temporary-chat",
+    "category": "worksec",
+    "question": "임시 채팅은 어떤 때 쓰는 기능일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI에게 내 취향을 오래 기억시키고 싶을 때"
+      },
+      {
+        "id": "b",
+        "text": "대화를 기록에 남기지 않고 잠깐 쓰고 싶을 때"
+      },
+      {
+        "id": "c",
+        "text": "여러 사람과 대화 기록을 함께 쓰고 싶을 때"
+      },
+      {
+        "id": "d",
+        "text": "대화를 오래 보관하고 여러 번 다시 보고 싶을 때"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "임시 채팅은 대화 기록에 남기지 않고 잠깐 쓰는 방식입니다. 그래도 민감한 정보는 넣지 않는 것이 좋습니다.",
+    "difficulty": "입문",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-team-plan",
+    "conceptId": "team-plan",
+    "category": "worksec",
+    "question": "팀 요금제를 가장 잘 설명한 것은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "가족끼리 사진을 나누는 저장 공간"
+      },
+      {
+        "id": "b",
+        "text": "여러 직원이 함께 쓰도록 만든 조직용 이용 상품"
+      },
+      {
+        "id": "c",
+        "text": "한 사람이 하루만 쓸 수 있는 체험권"
+      },
+      {
+        "id": "d",
+        "text": "AI가 만든 그림을 사고파는 장터"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "팀 요금제는 조직에서 여러 사람이 함께 쓰도록 만든 상품입니다. 세부 조건은 공식 안내에서 확인하세요.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-automation",
+    "conceptId": "automation",
+    "category": "worksec",
+    "question": "자동화하기에 가장 알맞은 일은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "처음 맡은 중요한 정책의 최종 결정"
+      },
+      {
+        "id": "b",
+        "text": "직원 간 갈등을 직접 만나 풀어 주는 일"
+      },
+      {
+        "id": "c",
+        "text": "한 번만 하고 끝나는 축사 낭독"
+      },
+      {
+        "id": "d",
+        "text": "매주 같은 방식으로 되풀이하는 설문 응답 분류"
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "자동화는 정해진 순서대로 되풀이하는 일에 알맞습니다. 중요한 판단은 사람이 해야 합니다.",
+    "difficulty": "기초",
+    "publishStatus": "published"
+  },
+  {
+    "id": "q-scheduled-tasks",
+    "conceptId": "scheduled-tasks",
+    "category": "worksec",
+    "question": "예약 작업 기능으로 할 수 있는 일은 무엇일까요?",
+    "options": [
+      {
+        "id": "a",
+        "text": "매주 월요일 아침마다 뉴스 요약을 받도록 정해 둔다"
+      },
+      {
+        "id": "b",
+        "text": "지난 대화를 한꺼번에 모두 지운다"
+      },
+      {
+        "id": "c",
+        "text": "AI 서비스의 로고를 바꾼다"
+      },
+      {
+        "id": "d",
+        "text": "AI의 목소리를 내 목소리로 바꾼다"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "예약 작업은 정해 둔 시간에 AI가 맡겨 둔 일을 알아서 실행하게 하는 기능입니다.",
+    "difficulty": "활용",
+    "publishStatus": "published"
+  }
+]

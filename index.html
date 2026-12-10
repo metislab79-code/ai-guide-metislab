@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0A7EA4" />
+    <meta name="description" content="처음 만나는 AI, 누구나 쉽게. AI 도구·기능·용어를 배우고 실습하는 AI GUIDE by METISLAB" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="AI GUIDE" />
+    <link rel="icon" type="image/png" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <title>AI GUIDE by METISLAB</title>
+    <script>
+      // 화면이 그려지기 전에 저장된 테마와 글자 크기를 적용합니다(깜빡임 방지).
+      try {
+        var s = JSON.parse(localStorage.getItem('aiguide.settings') || '{}');
+        var t = s.theme || 'system';
+        if (t === 'system') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+        document.documentElement.dataset.font = s.fontSize || 'md';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>이 앱을 사용하려면 자바스크립트를 켜 주세요.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

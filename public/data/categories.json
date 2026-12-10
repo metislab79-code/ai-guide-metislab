@@ -1,0 +1,32 @@
+{
+  "purposes": [
+    { "id": "writing", "title": "글쓰기", "icon": "PenLine", "description": "보고서, 안내문, 이메일 쓰기" },
+    { "id": "summary", "title": "자료 요약", "icon": "FileText", "description": "긴 문서를 짧게 정리하기" },
+    { "id": "search", "title": "검색 및 조사", "icon": "Search", "description": "정보를 찾고 출처 확인하기" },
+    { "id": "design", "title": "디자인 제작", "icon": "Palette", "description": "카드뉴스, 포스터 만들기" },
+    { "id": "video", "title": "영상 제작", "icon": "Clapperboard", "description": "짧은 영상과 장면 만들기" },
+    { "id": "music", "title": "음악 제작", "icon": "Music", "description": "노래와 배경음악 만들기" },
+    { "id": "data", "title": "데이터 분석", "icon": "BarChart3", "description": "표와 숫자 살펴보기" },
+    { "id": "app", "title": "앱 만들기", "icon": "AppWindow", "description": "말로 간단한 앱 만들기" }
+  ],
+  "conceptCategories": [
+    { "id": "basics", "title": "AI 기초", "description": "AI를 이해하는 첫걸음" },
+    { "id": "usage", "title": "AI 활용", "description": "AI를 잘 쓰는 방법" },
+    { "id": "connect", "title": "연결 및 확장", "description": "AI를 다른 서비스와 잇기" },
+    { "id": "workspace", "title": "작업 환경", "description": "AI와 일하는 공간" },
+    { "id": "safety", "title": "AI 안전", "description": "안전하게 쓰기 위한 상식" },
+    { "id": "work", "title": "업무 활용", "description": "업무에 바로 쓰는 기능" },
+    { "id": "worksec", "title": "업무 보안", "description": "회사에서 지켜야 할 것" }
+  ],
+  "faqCategories": [
+    "AI 시작하기", "AI 도구 사용법", "AI 기능", "AI 전문 용어", "프롬프트 작성",
+    "실습 및 오류 해결", "무료 및 유료 서비스", "개인정보 및 보안", "교육 및 강의 문의"
+  ],
+  "questionCategories": [
+    "AI 도구 사용법", "AI 기능", "AI 용어", "프롬프트", "실습 및 오류", "개인정보 및 보안", "교육 및 강의 문의", "기타"
+  ],
+  "questionTools": [
+    "ChatGPT", "Gemini", "Claude", "NotebookLM", "Perplexity", "Google AI Studio", "Google Flow",
+    "Microsoft Copilot", "Canva", "AI 음악 제작 도구", "기타"
+  ]
+}

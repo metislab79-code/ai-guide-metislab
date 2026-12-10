@@ -1,0 +1,50 @@
+# main 브랜치에 올리면 GitHub Pages로 자동 배포합니다.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build
+        env:
+          # 저장소 이름이 곧 하위 주소입니다. 예: https://아이디.github.io/ai-guide-metislab/
+          BASE_PATH: /${{ github.event.repository.name }}/
+          # Q&A 서버(Supabase)를 연결하려면 저장소 Settings → Secrets and variables → Actions → Variables 에 넣습니다.
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+        run: npm run build
+      # 상세 주소로 바로 들어오거나 새로고침해도 앱이 열리도록 404 화면을 앱 첫 화면으로 둡니다.
+      - run: cp dist/index.html dist/404.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
